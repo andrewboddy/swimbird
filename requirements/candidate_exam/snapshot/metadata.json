@@ -1,0 +1,1002 @@
+[
+  {
+    "symbol": "AAPL",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "AAPL",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "MSFT",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "MSFT",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "GOOGL",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "GOOGL",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "AMZN",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "AMZN",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "META",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "META",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "NVDA",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "NVDA",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "TSLA",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "TSLA",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "ORCL",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "ORCL",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "ADBE",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "ADBE",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "CRM",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "CRM",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "AVGO",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "AVGO",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "INTC",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "INTC",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "AMD",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "AMD",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "CSCO",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "CSCO",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "NFLX",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "NFLX",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "IBM",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "IBM",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "QCOM",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "QCOM",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "TXN",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "TXN",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "JPM",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "JPM",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "BAC",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "BAC",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "WFC",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "WFC",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "GS",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "GS",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "MS",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "MS",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "C",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "C",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "AXP",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "AXP",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "BLK",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "BLK",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "SCHW",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "SCHW",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "USB",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "USB",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "COF",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "COF",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "BRK-B",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "BRK-B",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "V",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "V",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "MA",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "MA",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "JNJ",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "JNJ",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "UNH",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "UNH",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "PFE",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "PFE",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "MRK",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "MRK",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "LLY",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "LLY",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "ABBV",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "ABBV",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "TMO",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "TMO",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "DHR",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "DHR",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "BMY",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "BMY",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "AMGN",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "AMGN",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "GILD",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "GILD",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "CVS",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "CVS",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "PG",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "PG",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "KO",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "KO",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "PEP",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "PEP",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "WMT",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "WMT",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "COST",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "COST",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "MDLZ",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "MDLZ",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "CL",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "CL",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "PM",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "PM",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "MO",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "MO",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "HD",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "HD",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "MCD",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "MCD",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "NKE",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "NKE",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "SBUX",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "SBUX",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "LOW",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "LOW",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "TJX",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "TJX",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "BKNG",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "BKNG",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "BA",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "BA",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "CAT",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "CAT",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "GE",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "GE",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "HON",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "HON",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "UPS",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "UPS",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "RTX",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "RTX",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "DE",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "DE",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "MMM",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "MMM",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "XOM",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "XOM",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "CVX",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "CVX",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "COP",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "COP",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "SLB",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "SLB",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "DIS",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "DIS",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "VZ",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "VZ",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "CMCSA",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "CMCSA",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "NEE",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "NEE",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "DUK",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "DUK",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "LIN",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "LIN",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "APD",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "APD",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "AMT",
+    "type": "equity",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "AMT",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "IWM",
+    "type": "etf",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "IWM",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "EWJ",
+    "type": "etf",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "EWJ",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "EFA",
+    "type": "etf",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "EFA",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "EEM",
+    "type": "etf",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "EEM",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "FXI",
+    "type": "etf",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "FXI",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "EWU",
+    "type": "etf",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "EWU",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "EWG",
+    "type": "etf",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "EWG",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "EWZ",
+    "type": "etf",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "EWZ",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "INDA",
+    "type": "etf",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "INDA",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "VEA",
+    "type": "etf",
+    "quote_ccy": "USD",
+    "base_ccy": null,
+    "source_ticker": "VEA",
+    "rows": 2097,
+    "first_date": "2018-01-02",
+    "last_date": "2026-05-06"
+  },
+  {
+    "symbol": "EURUSD",
+    "type": "fx",
+    "quote_ccy": "USD",
+    "base_ccy": "EUR",
+    "source_ticker": "EURUSD=X",
+    "rows": 2172,
+    "first_date": "2018-01-01",
+    "last_date": "2026-05-05"
+  },
+  {
+    "symbol": "GBPUSD",
+    "type": "fx",
+    "quote_ccy": "USD",
+    "base_ccy": "GBP",
+    "source_ticker": "GBPUSD=X",
+    "rows": 2172,
+    "first_date": "2018-01-01",
+    "last_date": "2026-05-05"
+  },
+  {
+    "symbol": "AUDUSD",
+    "type": "fx",
+    "quote_ccy": "USD",
+    "base_ccy": "AUD",
+    "source_ticker": "AUDUSD=X",
+    "rows": 2172,
+    "first_date": "2018-01-01",
+    "last_date": "2026-05-05"
+  },
+  {
+    "symbol": "NZDUSD",
+    "type": "fx",
+    "quote_ccy": "USD",
+    "base_ccy": "NZD",
+    "source_ticker": "NZDUSD=X",
+    "rows": 2172,
+    "first_date": "2018-01-01",
+    "last_date": "2026-05-05"
+  },
+  {
+    "symbol": "USDJPY",
+    "type": "fx",
+    "quote_ccy": "JPY",
+    "base_ccy": "USD",
+    "source_ticker": "JPY=X",
+    "rows": 2172,
+    "first_date": "2018-01-01",
+    "last_date": "2026-05-05"
+  },
+  {
+    "symbol": "USDCHF",
+    "type": "fx",
+    "quote_ccy": "CHF",
+    "base_ccy": "USD",
+    "source_ticker": "CHF=X",
+    "rows": 2172,
+    "first_date": "2018-01-01",
+    "last_date": "2026-05-05"
+  },
+  {
+    "symbol": "USDCAD",
+    "type": "fx",
+    "quote_ccy": "CAD",
+    "base_ccy": "USD",
+    "source_ticker": "CAD=X",
+    "rows": 2172,
+    "first_date": "2018-01-01",
+    "last_date": "2026-05-05"
+  },
+  {
+    "symbol": "USDSEK",
+    "type": "fx",
+    "quote_ccy": "SEK",
+    "base_ccy": "USD",
+    "source_ticker": "SEK=X",
+    "rows": 2172,
+    "first_date": "2018-01-01",
+    "last_date": "2026-05-05"
+  },
+  {
+    "symbol": "USDNOK",
+    "type": "fx",
+    "quote_ccy": "NOK",
+    "base_ccy": "USD",
+    "source_ticker": "NOK=X",
+    "rows": 2172,
+    "first_date": "2018-01-01",
+    "last_date": "2026-05-05"
+  },
+  {
+    "symbol": "USDSGD",
+    "type": "fx",
+    "quote_ccy": "SGD",
+    "base_ccy": "USD",
+    "source_ticker": "SGD=X",
+    "rows": 2172,
+    "first_date": "2018-01-01",
+    "last_date": "2026-05-05"
+  }
+]

@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+fx-service/build/
+
+# Binary mapped store — generated on first startup, not source
+store/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+out/
+fx-service/bin/
+
+# Claude Code local settings (device-specific)
+.claude/settings.local.json
+
+# Archives and personal notes
+candidate_exam.zip
+my_notes.md
