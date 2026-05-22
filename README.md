@@ -8,7 +8,7 @@ Spring Boot REST API serving historical FX/equity price data from CSV snapshots.
 cd fx-service && ./gradlew bootRun
 ```
 
-Service starts on `http://localhost:8080`. Data loaded from `../requirements/candidate_exam/snapshot` (relative to `fx-service/`).
+Service starts on `http://localhost:8080`. Data loaded from `../requirements/candidate_exam/snapshot` (relative to `fx-service/`). On first startup, a `store/` directory is created automatically in the project root to hold binary mapped files — no manual setup required.
 
 ## Endpoints
 
